@@ -1,0 +1,4 @@
+interface:
+  display_name: "Habit Loop Review"
+  short_description: "Audit how a web or iOS product earns repeat use, with an ethics gate"
+  default_prompt: "Use $habit-loop-review to audit how the product earns repeat use on web and iOS. Map the loop, find dead ends, review notifications and defaults, and reject manipulative mechanics. Leave the code unchanged."
