@@ -1,6 +1,6 @@
 # Habit Loop Review
 
-A skill for Codex and Claude Code that reviews how a web or iOS product earns repeat use. It maps the habit loop, finds where it breaks, and checks every mechanic against an ethics gate.
+A skill for AI coding agents that support SKILL.md. It reviews how a web or iOS product earns repeat use. It maps the habit loop, finds where it breaks, and checks every mechanic against an ethics gate.
 
 Suppose a budgeting app sends "We miss you!" after a week of silence, logging an expense takes five taps, and the search screen ends in "No results". The skill rewrites the reminder around the user's real situation, cuts the core action to the fewest steps, gives the empty search a useful next step, and rejects ideas such as confetti for spending or random rewards tied to money.
 
@@ -17,7 +17,7 @@ The goal is habit, not compulsion. A mechanic that raises usage but fails the re
 
 ## Install
 
-On macOS or Linux, clone the repository and run the block for each agent you use. These commands assume you have no existing skill with the same name.
+On macOS or Linux, clone the repository and link the skill folder into the skills directory of your agent. The examples below are for Codex and Claude Code; other agents that read SKILL.md work the same way. These commands assume you have no existing skill with the same name.
 
 ```sh
 git clone https://github.com/luzanovdm/habit-loop-review.git
@@ -32,7 +32,7 @@ mkdir -p "$HOME/.claude/skills"
 ln -s "$PWD/skills/habit-loop-review" "$HOME/.claude/skills/habit-loop-review"
 ```
 
-Start a new session in your project. Use `$habit-loop-review` in Codex or `/habit-loop-review` in Claude Code. To update the skill, run `git pull --ff-only` in this repository.
+Start a new session in your project. Call the skill by name, for example `$habit-loop-review` in Codex or `/habit-loop-review` in Claude Code. To update the skill, run `git pull --ff-only` in this repository.
 
 ## Example prompts
 
